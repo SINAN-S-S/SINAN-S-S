@@ -117,21 +117,26 @@ https://github.com/SINAN-S-S/GreenBasket
 
 ## 🏋️ AlphaFit
 
-Modern Gym Management Platform built using MERN Stack.
+A modern Gym Management & Fitness Platform built using the MERN Stack to manage gym members, workouts, nutrition, attendance, and fitness activities.
 
 ### Features
 
-* Secure Login
-* Workout Tracking
-* Diet Plans
-* Dashboard
-* Admin Panel
-* JWT Authentication
-* REST APIs
+* Member Management
+* Secure Login & JWT Authentication
+* Workout & Exercise Tracking
+* Diet & Nutrition Plans
+* QR-Based Attendance
+* Trainer Appointments
+* Fitness Progress Tracking
+* Membership & Billing
+* Challenges & Leaderboard
+* AI Fitness Assistant
+* Admin Dashboard
+* RESTful APIs
 
 **Tech Stack**
 
-React • Node.js • Express • MongoDB
+React • Node.js • Express • MongoDB • Mongoose • JWT • Cloudinary
 
 🔗 **Repository**
 
@@ -168,21 +173,43 @@ https://github.com/SINAN-S-S/Coffee-Shop
 
 <td width="50%">
 
-## 💻 Portfolio Website
+## 💻 Sinan OS – Interactive Personal Portfolio
 
-Personal Portfolio built with React.
+An interactive desktop-style personal portfolio built with React.js. Instead of a traditional portfolio layout, it provides an operating system-inspired experience where visitors can explore my profile, skills, projects, and other features through interactive desktop applications.
 
 ### Features
 
-* Dark Mode
-* Responsive Layout
-* Animated UI
-* Project Showcase
-* Contact Form
+- Desktop-style user interface
+- Multiple interactive application windows
+- Dark Mode and multiple themes
+- Responsive design for desktop and mobile
+- Animated boot screen and desktop interactions
+- About Me, Skills, Experience and Projects
+- AI-powered Chatbot integration
+- Robert – Interactive Robot Companion
+- Music Player with audio streaming
+- Mini Games
+- Interactive Terminal
+- Resume Viewer and ATS Checker
+- System Monitor
+- Admin Dashboard for content management
+- Dynamic content management through backend APIs
 
-**Tech Stack**
+### Tech Stack
 
-React • CSS
+**Frontend:** React.js, JavaScript, CSS, Vite
+
+**Backend:** Node.js, Express.js
+
+**Database:** MongoDB, Mongoose
+
+**Additional Technologies:** Three.js, REST APIs, JWT Authentication, Git, Vercel
+
+### Project Purpose
+
+The main goal of this project is to showcase my technical skills, development experience, and projects through a creative and interactive desktop operating system experience.
+
+
 
 🔗 **Repository**
 
