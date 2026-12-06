@@ -79,47 +79,48 @@ const developer = {
 
 ---
 
-# Projects
+# 🚀 Projects
+
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1200&color=3B82F6&center=true&vCenter=true&width=600&lines=Things+I've+Built+🛠️;Full+Stack+•+MERN+•+Real+World+Apps;Click+a+card+to+explore+👇" alt="Projects"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020817,100:1e40af&height=4&section=header"/>
+
+<br>
+
+<a href="https://github.com/SINAN-S-S/GYM_Final">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=SINAN-S-S&repo=GYM_Final&theme=tokyonight&hide_border=true&bg_color=020817&show_owner=true"/>
+</a>
+<a href="https://github.com/SINAN-S-S/GreenBasket">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=SINAN-S-S&repo=GreenBasket&theme=tokyonight&hide_border=true&bg_color=020817&show_owner=true"/>
+</a>
+<a href="https://github.com/SINAN-S-S/Coffee-Shop">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=SINAN-S-S&repo=Coffee-Shop&theme=tokyonight&hide_border=true&bg_color=020817&show_owner=true"/>
+</a>
+<a href="https://frontend-eight-roan-wcyidx1qb6.vercel.app/">
+  <img width="49%" src="https://img.shields.io/badge/🖥️_Sinan_OS-Open_Live_Portfolio-1e40af?style=for-the-badge&labelColor=020817"/>
+</a>
+
+</div>
+
+<br>
 
 <table>
 
 <tr>
 
-<td width="50%">
+<td width="50%" valign="top">
 
-## 🛒 GreenBasket
+### 🏋️ AlphaFit
+*Gym Management & Fitness Platform*
 
-Full Stack MERN E-Commerce Platform for Fresh Fruits & Vegetables.
+Modern MERN platform to manage gym members, workouts, nutrition, attendance and fitness activities.
 
-### Features
+<details>
+<summary><b>✨ Features</b></summary>
 
-* JWT Authentication
-* Shopping Cart
-* Wishlist
-* Razorpay Payment
-* Admin Dashboard
-* Product Management
-* Order Management
-* User Management
-* Responsive UI
-
-**Tech Stack**
-
-React • Node.js • Express • MongoDB
-
-🔗 **Repository**
-
-https://github.com/SINAN-S-S/GreenBasket
-
-</td>
-
-<td width="50%">
-
-## 🏋️ AlphaFit
-
-A modern Gym Management & Fitness Platform built using the MERN Stack to manage gym members, workouts, nutrition, attendance, and fitness activities.
-
-### Features
+<br>
 
 * Member Management
 * Secure Login & JWT Authentication
@@ -134,13 +135,49 @@ A modern Gym Management & Fitness Platform built using the MERN Stack to manage 
 * Admin Dashboard
 * RESTful APIs
 
-**Tech Stack**
+</details>
 
-React • Node.js • Express • MongoDB • Mongoose • JWT • Cloudinary
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
 
-🔗 **Repository**
+<a href="https://github.com/SINAN-S-S/GYM_Final"><img src="https://img.shields.io/badge/📂_Repository-020817?style=for-the-badge&logo=github"/></a>
 
-https://github.com/SINAN-S-S/GYM_Final
+</td>
+
+<td width="50%" valign="top">
+
+### 🛒 GreenBasket
+*Fresh Fruits & Vegetables E-Commerce*
+
+Full Stack MERN e-commerce platform for fresh fruits and vegetables.
+
+<details>
+<summary><b>✨ Features</b></summary>
+
+<br>
+
+* JWT Authentication
+* Shopping Cart
+* Wishlist
+* Razorpay Payment
+* Admin Dashboard
+* Product Management
+* Order Management
+* User Management
+* Responsive UI
+
+</details>
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+<a href="https://github.com/SINAN-S-S/GreenBasket"><img src="https://img.shields.io/badge/📂_Repository-020817?style=for-the-badge&logo=github"/></a>
 
 </td>
 
@@ -148,36 +185,44 @@ https://github.com/SINAN-S-S/GYM_Final
 
 <tr>
 
-<td width="50%">
+<td width="50%" valign="top">
 
-## ☕ Coffee Shop
+### ☕ Coffee Shop
+*Responsive Coffee Shop Website*
 
-Responsive Coffee Shop Website.
+Clean, responsive coffee shop website built with reusable React components.
 
-### Features
+<details>
+<summary><b>✨ Features</b></summary>
+
+<br>
 
 * Modern UI
 * Product Showcase
 * Responsive Design
 * React Components
 
-**Tech Stack**
+</details>
 
-React • CSS • Bootstrap
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-🔗 **Repository**
-
-https://github.com/SINAN-S-S/Coffee-Shop
+<a href="https://github.com/SINAN-S-S/Coffee-Shop"><img src="https://img.shields.io/badge/📂_Repository-020817?style=for-the-badge&logo=github"/></a>
 
 </td>
 
-<td width="50%">
+<td width="50%" valign="top">
 
-## 💻 Sinan OS – Interactive Personal Portfolio
+### 💻 Sinan OS
+*Interactive Personal Portfolio* ⭐
 
-An interactive desktop-style personal portfolio built with React.js. Instead of a traditional portfolio layout, it provides an operating system-inspired experience where visitors can explore my profile, skills, projects, and other features through interactive desktop applications.
+Desktop-style portfolio built with React.js. Visitors explore my profile, skills and projects through an operating system-inspired experience with interactive apps.
 
-### Features
+<details>
+<summary><b>✨ Features</b></summary>
+
+<br>
 
 - Desktop-style user interface
 - Multiple interactive application windows
@@ -195,25 +240,18 @@ An interactive desktop-style personal portfolio built with React.js. Instead of 
 - Admin Dashboard for content management
 - Dynamic content management through backend APIs
 
-### Tech Stack
+</details>
 
-**Frontend:** React.js, JavaScript, CSS, Vite
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-**Backend:** Node.js, Express.js
-
-**Database:** MongoDB, Mongoose
-
-**Additional Technologies:** Three.js, REST APIs, JWT Authentication, Git, Vercel
-
-### Project Purpose
-
-The main goal of this project is to showcase my technical skills, development experience, and projects through a creative and interactive desktop operating system experience.
-
-
-
-🔗 **Repository**
-
-https://frontend-eight-roan-wcyidx1qb6.vercel.app/
+<a href="https://frontend-eight-roan-wcyidx1qb6.vercel.app/"><img src="https://img.shields.io/badge/🌐_Live_Demo-1e40af?style=for-the-badge"/></a>
 
 </td>
 
